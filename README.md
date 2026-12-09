@@ -6,7 +6,7 @@ An interactive, single-page dashboard that tracks sales, costs, profit, shipment
 
 ## 🖼️ Dashboard Preview
 
-![Sales and Profitability Dashboard](dashboard.png)
+![Sales and Profitability Dashboard](dashboard.png.png)
 
 ## 🎯 Objective
 
